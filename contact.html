@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - North Star Bakery</title>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+        <header>
+        <nav aria-label="Primary"></nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </header>
+    </header>
+    <main>
+        <h2>Preorder & Inquiry Form</h2>
+        <form action="/contact" method="post">
+            <fieldset>
+                <legend>Contact Information</legend>
+                Full Name
+                <input type="text" name="fullName" minlength="2" maxlength="50" required>
+                Email
+                <input type="email" name="email" required>
+            </fieldset>
+            <fieldset>
+                <legend>Request Type</legend>
+                Pre order
+                <input type="radio" name="requestType">
+                General Inquiry
+                <input type="radio" name="requestType">
+                <fieldset>
+                    <legend>Order Information</legend>
+                    Goods
+                    <select name="Goods">
+                        <option value="">-- Select a Product --</option>
+                        <option value="chocolateRye">Signature Loaf (Chocolate Rye Bread)</option>
+                        <option value="breads">Breads (variety)</option>
+                        <option value="pastries">Pastries (variety)</option>
+                    </select>
+                    Quantity
+                    <input type="number" min="1" name="quantity">
+                    Pickup date
+                    <input type="date" name="pickupDate">
+                    Order notes
+                    <input type="textarea" name="orderNotes" minlength="5" maxlength="500" placeholder="Enter details about your order here.">
+                    Allergy notes
+                    <input type="textarea" name="allergyNotes" minlength="5" maxlength="500">
+                </fieldset>
+                <fieldset>
+                    <legend>General Inquiry</legend>
+                    <input type="textarea" name="generalInquiry" minlength="5" maxlength="1000" placeholder="Type your question here.">
+                </fieldset>
+            </fieldset>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <h2>Location Information</h2>
+        <p>123 W Street, Smalltown PA 12345, at the corner of W Street and E Street, just down the street from the fire station.</p>
+        <h2>Hours of Operation</h2>
+        <p>Monday to Friday, 8AM-5PM.</p>
+    </main>
+    <footer>
+        <nav aria-label="Footer"></nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+    </footer>
+</body>
+</html>
