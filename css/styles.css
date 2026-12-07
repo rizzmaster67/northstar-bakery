@@ -1,0 +1,161 @@
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+#logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    color: #fbdfa2;
+    background-color: #894e3f;
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    bold: 700;
+    padding: 1.25rem;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    color: #332421;
+    font-family: Georgia, serif;
+    font-size: 1.75rem;
+}
+
+h3 {
+    display: flex;
+    justify-content: center;
+    color: #332421;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+}
+
+p { 
+    font-size: 1.25rem;
+    padding: 1rem;
+}
+
+.info {
+    display: flex;
+    gap: 20px;
+}
+
+.hours, .location {
+    flex: 1;
+    font-size: 1.25rem;
+    max-width: 90%;
+    margin-inline: auto;
+    height: auto;
+}
+
+legend {
+    font-size: 1.25em;
+}
+
+article, form {
+    color: #332421;
+    background-color: #FFDDBA;
+    font-size: 1.25em
+    border-width: 1rem;
+    border-style: solid;
+    border-color: #332421;
+    padding: 1em;
+    margin: 2em;
+}
+
+.media {
+    display: block;
+    margin-inline: auto;
+    max-width: 80%;
+    height: auto;
+}
+
+a {
+    color: #894e3f;
+    text-decoration:none;
+}
+
+a:hover {
+    transition: color 0.25s;
+    color: #332421;
+}
+
+a:focus-visible {
+    outline: 2px solid #332421;
+    border-color: #332421;
+}
+
+/* Mobile: base styles */
+.nav-links {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    background-color: #FFB9CD;
+    font-family:Georgia, serif;
+    font-size: 1.75rem;
+    margin: 1em;
+    border-radius: 16px;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 1rem;
+    list-style-type: none;
+    bold: 500;
+}
+
+/* Tablet: 768px and up */
+@media (min-width: 768px) {
+        .nav-links {
+        flex-direction: row;
+    }
+}
+
+/* Desktop: 1024px and up */
+@media (min-width: 1024px) {
+        .container {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 768px) {
+    footer {
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+}
+
+/* Buttons */
+button {
+    width: 44px;
+    height: 44px;
+    padding: 12px 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    color: #fbdfa2;
+    background-color: #894e3f;
+    font-size: 1rem;
+}
+
+button:active {
+    background-color: #332421;
+}
+
+button:hover {
+    transition: background-color 0.25s;
+    background-color: #332421;
+}
+
+button:focus-visible {
+    outline: 3px solid #332421;
+    border-color: #332421;
+}
