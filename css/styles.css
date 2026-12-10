@@ -4,6 +4,12 @@
 box-sizing: border-box;
 }
 
+
+body {
+    background-color: #FDF8F2;
+}
+
+
 #logo {
     display: flex;
     flex-direction: column;
@@ -158,4 +164,61 @@ button:hover {
 button:focus-visible {
     outline: 3px solid #332421;
     border-color: #332421;
+}
+
+
+/* Dark theme overrides (dark-mode.js) */
+
+body.dark-theme {
+    background-color: #1C1917;
+}
+
+body.dark-theme .nav-links {
+    background-color: #9048b8;
+}
+
+body.dark-theme a {
+    color: #fbdfa2;
+}
+
+
+body.dark-theme h1 {
+    background-color: #3b251f;
+}
+
+body.dark-theme h2,
+body.dark-theme h3 {
+    color: #FDF8F2;
+}
+
+body.dark-theme article,
+body.dark-theme form {
+    border-color: #FDF8F2;
+    background-color: #2B1A12;
+    color: #FDF8F2;
+}
+
+/* transition class */
+/* Ignore this
+body.theme-transition,
+body.theme-transition .nav-links,
+body.theme-transition a,
+body.theme-transition h1,
+body.theme-transition h2,
+body.theme-transition h3,
+body.theme-transition article,
+body.theme-transition form {
+    transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease;
+}
+*/
+
+/* error classes for contact.html */
+
+.error-message {
+    color: red;
+    font-size: 0.9rem;
+}
+
+.input-error {
+    border-color: red;
 }
